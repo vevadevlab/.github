@@ -1,6 +1,6 @@
 # VEVA DEV
 
-**Open source projects for the web.**
+**Small open source tools.**
 
 ## Projects
 
@@ -10,6 +10,18 @@ An extension for Chromium-based browsers such as Chrome and Edge: stamp or sign 
 
 - Website: https://yinji.veva.dev
 - Source: https://github.com/vevadevlab/yinji
+
+### SealPrint
+
+A virtual PDF printer for macOS: print from apps that use the standard Print dialog and get a PDF, with AES-256 encryption applied automatically once you have set it up. Requires macOS 13 or later on Apple silicon. Free, open source (MIT), everything stays on your Mac. Not yet on the Mac App Store and no prebuilt download, so you build it from source. An independent project, not affiliated with Apple.
+
+- Source: https://github.com/vevadevlab/sealprint
+
+### blubatt
+
+A tiny tray / menu bar tool that shows the battery level of Logitech Bluetooth keyboards and mice on Windows and macOS. Bluetooth connections only; devices connected through a USB receiver are untested. Free, open source (MIT). No prebuilt download, so you build it from source. Unofficial; not affiliated with Logitech.
+
+- Source: https://github.com/vevadevlab/blubatt
 
 ### VEVA design system
 
@@ -33,7 +45,7 @@ https://ko-fi.com/vevadev
 
 # VEVA DEV（中文）
 
-**網頁用的開源專案。**
+**小而實用的開源工具。**
 
 ## 專案
 
@@ -43,6 +55,18 @@ Chromium 系瀏覽器（Chrome、Edge）的擴充功能：為 PDF 蓋章或簽�
 
 - 官網：https://yinji.veva.dev
 - 原始碼：https://github.com/vevadevlab/yinji
+
+### SealPrint
+
+macOS 的虛擬 PDF 印表機：在使用標準列印對話框的 App 中列印就存成 PDF，加密設定一次後自動套用 AES-256。需要 macOS 13 以上、搭載 Apple 晶片的 Mac。免費、開源（MIT），資料全程留在你的 Mac 上。尚未上架 Mac App Store，也沒有預先編譯的下載檔，需從原始碼自行建置。獨立專案，與 Apple 無隸屬關係。
+
+- 原始碼：https://github.com/vevadevlab/sealprint
+
+### blubatt
+
+在 Windows 系統匣、macOS 選單列顯示 Logitech 藍牙鍵盤與滑鼠電量的小工具。只支援藍牙直連，透過 USB 接收器連線的裝置沒有測過。免費、開源（MIT）。沒有預先編譯的下載檔，需從原始碼自行建置。非官方專案，與 Logitech 無隸屬關係。
+
+- 原始碼：https://github.com/vevadevlab/blubatt
 
 ### VEVA 設計系統
 
